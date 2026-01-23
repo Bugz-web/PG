@@ -846,3 +846,32 @@ a {
     max-width: 500px;
     margin: 0 auto;
 }
+
+
+
+/*  Features */
+
+.feature {
+    gap: 4rem 2rem;
+    /* max-width: 100%; */
+    margin-top: 6rem;
+}
+
+
+.feature__heading {
+    margin: 1rem 0;
+}
+
+
+.feature__image {
+    width: 100%;
+}
+
+
+
+@media screen and (min-width: 650px) {
+    .feature:nth-of-type(even) .feature__content {
+
+        order: 2;
+    }
+}
